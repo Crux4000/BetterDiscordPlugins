@@ -1,4 +1,7 @@
 # BetterDiscordPlugins
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/crux40000)
+
 Better Discord Plugins That Barely Work
 
 
@@ -96,6 +99,10 @@ Enable automatic tracking in the settings to have the plugin automatically add m
 ## License
 
 [MIT License](LICENSE)
+
+## Support
+
+These plugins are free. If one has been useful to you, you can [buy me a coffee](https://ko-fi.com/crux40000).
 
 ## Credits
 
